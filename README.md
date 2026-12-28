@@ -1,5 +1,7 @@
 # CAT MD6200 Drill Controls
 
+[Inspect plugin source](src/) · [Rebuild and verify the DLL](BUILD.md) · [Release v0.2](https://github.com/PrimetimesMods/PT-CAT-MD6200-Controls/releases/tag/v0.2)
+
 **Dirt Town** · PrimetimesMods · Windows x64 · Single player
 
 [**Download PT MD6200 Controls v0.2 (.zip)**](https://github.com/PrimetimesMods/PT-CAT-MD6200-Controls/raw/refs/heads/main/downloads/PT_MD6200_Controls_0.2.zip) &nbsp; · &nbsp; [Get Mod Loader 4.1.7](https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.7) &nbsp; · &nbsp; [Report a problem](https://github.com/PrimetimesMods/PT-CAT-MD6200-Controls/issues)

@@ -1,0 +1,11 @@
+name = "PT MD6200 Drill Controls"
+version = "0.2"
+author = "PrimetimesMods"
+loader = "4.1.7"
+game = ["8bc760ee0dcf"]
+events = ["tick"]
+
+[[site_edit]]
+file = "rock.toml"
+find = "max_charges = 3"
+replace = "max_charges = 30"
